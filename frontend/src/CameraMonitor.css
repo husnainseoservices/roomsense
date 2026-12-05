@@ -1,0 +1,48 @@
+.camera-page{display:flex;flex-direction:column;gap:20px;color:#17251e}
+.camera-page-header{display:flex;align-items:flex-start;justify-content:space-between;gap:16px}
+.camera-eyebrow{font-size:10px;font-weight:800;letter-spacing:1.5px;color:#238568}
+.camera-page-header h2{font-size:27px;margin:8px 0 5px}
+.camera-page-header p{margin:0;color:#829088;font-size:13px}
+.camera-state{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border-radius:20px;background:#f1f3f2;color:#7a8780;font-size:11px;font-weight:700}
+.camera-state i,.camera-live-label i{width:7px;height:7px;border-radius:50%;background:#9ba59f;display:inline-block}
+.camera-state-ready{background:#eaf7f0;color:#238568}
+.camera-state-ready i,.camera-live-label i{background:#20a477}
+.camera-layout{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(280px,.9fr);gap:18px;align-items:start}
+.camera-view-card,.camera-info-card{background:#fff;border:1px solid #e9efeb;border-radius:14px;overflow:hidden}
+.camera-card-heading{padding:16px 18px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #edf1ee}
+.camera-card-heading b{display:flex;align-items:center;gap:8px;font-size:14px}
+.camera-card-heading b svg{color:#238568}
+.camera-card-heading small{display:block;color:#89958e;font-size:11px;margin-top:5px}
+.camera-refresh,.camera-url-form button{border:1px solid #e2eae5;background:#fff;color:#315c4c;border-radius:8px;padding:8px 11px;font-size:11px;font-weight:700;display:inline-flex;align-items:center;gap:7px;cursor:pointer}
+.camera-refresh:disabled{opacity:.45;cursor:not-allowed}
+.camera-screen{height:470px;background:#101714;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.camera-screen img{width:100%;height:100%;object-fit:contain}
+.camera-placeholder{max-width:360px;text-align:center;padding:24px;color:#c5d0ca}
+.camera-placeholder>svg{color:#8aa99a}
+.camera-placeholder h3{font-size:16px;color:#eef4f0;margin:14px 0 8px}
+.camera-placeholder p{font-size:12px;line-height:1.6;color:#a7b5ad}
+.camera-live-label{position:absolute;top:14px;left:14px;background:#14231dcc;color:#fff;border-radius:5px;padding:6px 9px;font-size:10px;font-weight:800;letter-spacing:1px;display:flex;align-items:center;gap:7px}
+.camera-disclaimer{font-size:11px;color:#87948d;line-height:1.6;margin:0;padding:12px 17px}
+.camera-sidebar{display:flex;flex-direction:column;gap:14px}
+.camera-info-card{padding:16px}
+.camera-info-title{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:18px}
+.camera-info-title>b{font-size:14px}
+.camera-info-title>span{display:flex;align-items:center;gap:5px;background:#edf8f2;color:#27876b;border-radius:15px;padding:5px 8px;font-size:9px;font-weight:800}
+.motion-result{display:flex;align-items:center;gap:11px;padding:12px;border-radius:9px;background:#f4f6f5}
+.motion-indicator{width:10px;height:10px;border-radius:50%;background:#a5aea9;flex:none}
+.motion-active{background:#fff5ed}
+.motion-active .motion-indicator{background:#e58a36;box-shadow:0 0 0 4px #fbe7d6}
+.motion-result strong{font-size:12px;display:block}
+.motion-result small{font-size:10px;color:#89958e;display:block;margin-top:4px;line-height:1.4}
+.camera-url-form{display:flex;flex-direction:column;gap:9px}
+.camera-url-form label{font-size:11px;font-weight:700;color:#53645b}
+.camera-url-form input{width:100%;box-sizing:border-box;border:1px solid #dfe8e2;border-radius:8px;padding:11px;font-size:12px;outline:none}
+.camera-url-form input:focus{border-color:#4aa889}
+.camera-url-form>small{font-size:10px;color:#89958e;line-height:1.5}
+.camera-url-form button{justify-content:center;background:#eaf7f0;border-color:#eaf7f0;color:#238568;margin-top:3px}
+.camera-saved{font-size:10px;color:#238568;margin:0}
+.camera-note{display:flex;gap:9px;padding:13px;background:#fff9ef;border:1px solid #f4ead7;border-radius:10px;color:#806b48}
+.camera-note svg{flex:none;margin-top:1px}
+.camera-note p{font-size:10px;line-height:1.55;margin:0}
+@media(max-width:900px){.camera-layout{grid-template-columns:1fr}.camera-screen{height:360px}}
+@media(max-width:560px){.camera-page-header{flex-direction:column}.camera-page-header h2{font-size:23px}.camera-screen{height:250px}.camera-card-heading{align-items:flex-start;gap:10px;flex-direction:column}}

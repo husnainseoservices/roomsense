@@ -1,0 +1,37 @@
+.voice-assistant{max-width:900px;margin:0 auto;padding:0;overflow:hidden}
+.voice-heading{display:flex;align-items:center;justify-content:space-between;padding:20px 22px;border-bottom:1px solid #edf1ef}
+.voice-brand{display:flex;align-items:center;gap:12px}
+.voice-brand h2{font:700 15px Manrope;margin:0 0 4px}
+.voice-mark{width:39px;height:39px;border-radius:12px;background:#e6f5ef;color:#16845c;display:grid;place-items:center}
+.voice-icon-button,.voice-send{width:40px;height:40px;border:1px solid #e2e9e5;background:#fff;border-radius:11px;color:#52645a;display:grid;place-items:center;cursor:pointer;flex:none}
+.voice-icon-button:disabled,.voice-send:disabled{opacity:.5;cursor:not-allowed}
+.voice-icon-button.listening{color:#b54747;background:#fff0f0;border-color:#f4d4d4}
+.voice-messages{height:min(55vh,520px);min-height:280px;overflow:auto;padding:20px 22px;display:flex;flex-direction:column;gap:14px}
+.voice-message{max-width:82%;display:flex;align-items:flex-start;gap:9px}
+.voice-message>span{width:25px;height:25px;border-radius:8px;background:#edf7f2;color:#16845c;display:grid;place-items:center;flex:none;font-size:9px;font-weight:700}
+.voice-message p{margin:0;padding:11px 13px;border-radius:4px 13px 13px;background:#f3f7f5;font-size:13px;line-height:1.55;white-space:pre-wrap}
+.voice-message.user{align-self:flex-end;flex-direction:row-reverse}
+.voice-message.user>span{background:#e8edeb;color:#58665f}
+.voice-message.user p{background:#eaf6f0;border-radius:13px 4px 13px 13px}
+.voice-thinking{color:#89958f;font-size:12px;padding-left:34px}
+.voice-error{margin:0 22px 12px;color:#a33d3d;background:#fff0f0;padding:10px 12px;border-radius:8px;font-size:12px;line-height:1.5}
+.voice-compose{display:flex;align-items:center;gap:9px;padding:14px 22px;border-top:1px solid #edf1ef}
+.voice-compose input{min-width:0;flex:1;padding:12px;border:1px solid #e2e9e5;border-radius:10px;font:inherit;font-size:13px;outline-color:#16845c}
+.voice-send{background:#16845c;color:#fff;border-color:#16845c}
+.voice-disclaimer{margin:0;padding:0 22px 18px;color:#8a9690;font-size:10px;line-height:1.5}
+.voice-header-actions{display:flex;align-items:center;gap:8px}
+.assistant-widget-panel{position:fixed;right:22px;bottom:88px;width:min(440px,calc(100vw - 32px));max-height:calc(100vh - 112px);z-index:1001}
+.assistant-widget-panel[hidden]{display:none}
+.voice-assistant--compact{width:100%;max-width:none;max-height:calc(100vh - 112px);display:flex;flex-direction:column;box-shadow:0 14px 48px #13241d30}
+.voice-assistant--compact .voice-heading{padding:14px 16px}
+.voice-assistant--compact .voice-mark{width:34px;height:34px}
+.voice-assistant--compact .voice-messages{height:min(42vh,380px);min-height:180px;padding:15px 16px;flex:1}
+.voice-assistant--compact .voice-compose{padding:11px 14px}
+.voice-assistant--compact .voice-compose input{padding:10px}
+.voice-assistant--compact .voice-icon-button,.voice-assistant--compact .voice-send{width:38px;height:38px}
+.voice-assistant--compact .voice-disclaimer{padding:0 16px 13px;font-size:9px}
+.assistant-launcher{position:fixed;right:22px;bottom:20px;z-index:1002;display:flex;align-items:center;gap:9px;padding:13px 18px;border:0;border-radius:999px;background:#16845c;color:#fff;font:700 13px 'DM Sans',sans-serif;box-shadow:0 7px 22px #153d2d38;cursor:pointer;transition:background .15s,transform .15s}
+.assistant-launcher:hover{background:#116e4c;transform:translateY(-2px)}
+.assistant-launcher:focus-visible,.voice-icon-button:focus-visible,.voice-send:focus-visible{outline:3px solid #9ed8bb;outline-offset:3px}
+@media(max-width:650px){.voice-heading,.voice-compose{padding-left:14px;padding-right:14px}.voice-messages{padding:16px 14px}.voice-message{max-width:94%}.voice-error{margin-left:14px;margin-right:14px}.voice-disclaimer{padding-left:14px;padding-right:14px}}
+@media(max-width:650px){.assistant-widget-panel{right:12px;bottom:78px;width:calc(100vw - 24px);max-height:calc(100vh - 94px)}.voice-assistant--compact{max-height:calc(100vh - 94px)}.voice-assistant--compact .voice-messages{height:min(42vh,340px);min-height:160px}.assistant-launcher{right:14px;bottom:14px;padding:12px 15px}}
